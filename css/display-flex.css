@@ -1,0 +1,10 @@
+.container{
+  display: flex;
+  flex-direction: column-reverse;
+}
+.box{
+    width: 100px;
+    padding: 40px;
+    background: greenyellow;
+    margin: 10px;
+}

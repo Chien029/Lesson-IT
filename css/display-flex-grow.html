@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Grow</title>
+</head>
+<body>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .flex-item{
+            background:gray;
+            text-align: center;
+            width: 100px;
+            padding: 30px;
+            margin: 10px;
+            color: whitesmoke;
+        }
+        .container{
+           
+            background:greenyellow;
+            display: flex;
+        }
+        .item-1{
+            flex-grow: 0.6;
+        }
+        .item-2{
+            flex-grow: 0.4;
+        }
+    </style>
+    <h1>Flex Order</h1>
+    <div class="container">
+        <div class="flex-item item-1">1</div>
+        <div class="flex-item item-2">2</div>
+    </div>
+</body>
+</html>

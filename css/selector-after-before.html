@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector before after</title>
+</head>
+
+<body>
+    <style>
+        h2.before {
+            content: "";
+        }
+
+        .list-post a:before {
+            content: url(https://tse1.mm.bing.net/th/id/OIP.bHnMksXqlEnnEXMBhulgjQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+            width: 30px;
+        }
+
+        .list-post a:after {
+            content: url(https://tse1.mm.bing.net/th/id/OIP.bHnMksXqlEnnEXMBhulgjQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+            width: 30px;
+        }
+    </style>
+    <h2>Selector before after</h2>
+    <ul class="list-post">
+        <li><a href="" class="new">Bai viet so 1</a></li>
+        <li><a href="">Bai viet so 1</a></li>
+        <li><a href="">Bai viet so 1</a></li>
+        <li><a href="" class="new">Bai viet so 1</a></li>
+    </ul>
+</body>
+
+</html>

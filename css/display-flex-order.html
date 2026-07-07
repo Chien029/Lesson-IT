@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Order</title>
+</head>
+<body>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .flex-item{
+            background:gray;
+            text-align: center;
+            width: 100px;
+            padding: 50px;
+            margin: 10px;
+            color: whitesmoke;
+        }
+        .container{
+            width: 960px;
+            margin: auto;
+            background:greenyellow;
+            display: flex;
+        }
+        .item-1{
+            order:1;
+        }.item-4{
+            order:2;
+        }
+    </style>
+    <h1>Flex Order</h1>
+    <div class="container">
+        <div class="flex-item item-1">1</div>
+        <div class="flex-item item-2">2</div>
+        <div class="flex-item item-3">3</div>
+        <div class="flex-item item-4">4</div>
+    </div>
+</body>
+</html>
