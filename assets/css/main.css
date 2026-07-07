@@ -1,0 +1,277 @@
+/*
+Từ tổng quan đến chi tiết 
+Từ trong ra ngoài 
+Từ sau ra trước 
+Từ trên xuống dưới 
+Từ trái sang phải  */
+body {
+  font-family: "Open sans";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.container {
+  width: 1170px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0px auto;
+  display: flex;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+/* ==============HEADER=============== */
+#header {
+  background: #23282d;
+  padding-top: 27px;
+  padding-bottom: 8px;
+}
+nav {
+  margin-top: 7px;
+  flex: 100%;
+  border-right: solid #ff2d2d 15px;
+}
+nav ul#main-menu {
+  margin-bottom: 0;
+}
+form#search {
+  position: relative;
+}
+form#search input {
+  background: #131619;
+  width: 247px;
+  border: none;
+  outline: none;
+  padding: 9px 42px 9px 15px;
+  color: whitesmoke;
+}
+form#search button {
+  position: absolute;
+  right: 3px;
+  top: 9px;
+  border: none;
+  background: #131619;
+  color: #938f8fee;
+}
+form#search :hover {
+  color: white;
+}
+ul#main-menu li a {
+  color: #eeee;
+  display: block;
+  padding: 6px 20px;
+}
+ul#main-menu li:first-child a {
+  padding-left: 0px;
+}
+
+ul#main-menu li:hover a,
+ul#main-menu li.active a {
+  color: #4db2ec;
+  text-decoration: none;
+}
+/* ==================FEATURED POST================== */
+#wr-featured-post {
+  padding-bottom: 20px;
+}
+.box .header-box h3 {
+  display: inline-block;
+  background: #23282d;
+  color: #eeee;
+  margin-top: 32px;
+  padding: 1px 15px 2px 15px;
+  font-weight: 600;
+  padding-bottom: 0;
+  text-transform: uppercase;
+}
+.box .body-box {
+  padding-top: 20px;
+  width: 1140px;
+}
+ul.list-featured_post li {
+  flex: 360px 0 1;
+}
+ul.list-featured_post li a.little-post {
+  color: #5f5f5f;
+  text-transform: uppercase;
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+}
+ul.list-featured_post li a.post-thumb {
+  display: block;
+}
+ul.list-featured_post li a.post-thumb:hover img {
+  transform: scale(1.05);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+.box.featured-post .body-box {
+  border-bottom: 1px solid #dadada;
+  padding-bottom: 20px;
+}
+
+/* ==================WR-CONTENT================== */
+/* #wr-content {
+  padding-bottom: 80px;
+} */
+.content {
+  flex: 765px;
+  padding-right: 15px;
+}
+.sidebar {
+  flex: 375px;
+  padding-left: 15px;
+}
+/* ----------------Content---------------- */
+#wr-content .new-post .header-box h3 {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  background: #4db2ec;
+  border-bottom: 2px solid #4db2ec;
+}
+#wr-content .new-post .header-box {
+  margin-bottom: 30px;
+  border-bottom: 3px solid #4db2ec;
+}
+ul.list-post li a.post-thumb {
+  flex: 280px;
+  padding-right: 15px;
+  display: block;
+}
+ul.list-post li .more-info {
+  padding-left: 15px;
+}
+ul.list-post li .more-info a.post-title {
+  color: #111111;
+  font-size: 21px;
+  display: block;
+  text-decoration: none;
+}
+
+ul.list-post li .more-info a.post-title:hover {
+  color: #4db2ec;
+}
+ul.list-post li .more-info .post-published {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 0px;
+}
+ul.list-post li .more-info .post-published a {
+  color: #111111;
+}
+ul.list-post li .more-info .post-date {
+  color: #aaaa;
+}
+ul.list-post li .more-info .post-excerpt {
+  font-size: 13px;
+  font-weight: 400;
+  color: #777777;
+  padding-bottom: 0;
+}
+ul.list-post li {
+  margin-bottom: 40px;
+}
+/* ---------------------Sidebar---------------- */
+.sidebar a.ads {
+  display: block;
+  margin-bottom: 20px;
+}
+.sidebar .header-box h3 {
+  background: #ff2d2d;
+  margin-bottom: 0;
+}
+.sidebar .header-box {
+  border-bottom: #ff2d2d solid 2px;
+  margin-bottom: 36px;
+}
+ul.list-topic li a {
+  color: #212121;
+  display: block;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 0px;
+  position: relative;
+}
+ul.list-topic li a .num-post {
+  position: absolute;
+  top: 7px;
+  right: 20px;
+}
+ul.list-topic li a:hover {
+  color: #ff2d2d;
+}
+
+/* ==================footer================== */
+#footer {
+  background: #2e2f30;
+  padding-top: 52px;
+  padding-bottom: 75px;
+  color: #f6f6f6;
+}
+#footer .box-header {
+  padding-bottom: 35px;
+}
+#footer .box.logo-footer {
+  width: 280px;
+}
+#footer .box.logo-footer .box-header {
+  visibility: hidden;
+}
+#footer .about-us {
+  width: 680px;
+  padding-left: 15px;
+  padding-right: 185px;
+}
+#footer .box.follow-us {
+  width: 180px;
+  padding-right: 15px;
+}
+#footer .box.about-us .box-body p {
+  font-size: 14px;
+}
+#footer .box-header h3 {
+  text-transform: uppercase;
+}
+#footer .box.follow-us ul#list-social li {
+  margin-right: 15px;
+  background: #434648;
+}
+#footer .box.follow-us ul#list-social li a {
+  display: block;
+  color: #eeeeee;
+  padding: 5px 6px;
+}
+#footer .box.follow-us ul#list-social li a:hover {
+  color: #4db2ec;
+}
+
+/* ==================wr-copyright================== */
+#wr-copyright {
+  background: #222527;
+  color: #ffffff;
+  font-size: 14px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+#wr-copyright .copyright {
+  margin-bottom: 0;
+}
+#wr-copyright ul#footer-menu {
+  margin-bottom: 0;
+}
+.container #footer-menu li {
+  padding-right: 15px;
+}
+.container #footer-menu li a {
+  color: #f3f3f3;
+  text-decoration: none;
+  font-size: 14px;
+}
+.container #footer-menu li:hover a {
+  color: #4db2ec;
+}
+#footer-menu li:last-child {
+  padding-right: 0;
+}
